@@ -1,6 +1,4 @@
-![Imageclub](Media/Imageclub.jpeg)
-
-<h2>Bot Overview</h2>
+<h2>Skeleton Overview</h2>
 <p>Platform: WhatsApp</p>
 <p>Programming Language: JavaScript</p>
 
