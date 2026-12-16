@@ -9,7 +9,5 @@
 <p>Fun Group Features</p>
 <p>Command List: < 20 commands available</p> 
 
-<div><b>MORE COMMANDS AND BOT DEVELOPMENT WOULD HAPPEN EVENTUALLY </b></div>
-
 <h2>Technical Details</h2>
 <p>Built using JavaScript</p>
